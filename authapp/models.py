@@ -35,14 +35,14 @@ class Trainer(models.Model):
     name=models.CharField(max_length=55)
     gender=models.CharField(max_length=25)
     phone=models.CharField(max_length=25)
-    salary=models.IntegerField(max_length=25)
+    salary=models.IntegerField()
     timeStamp=models.DateTimeField(auto_now_add=True,blank=True)
     def __str__(self):
         return self.name
 
 class MembershipPlan(models.Model):
     plan=models.CharField(max_length=185)
-    price=models.IntegerField(max_length=55)
+    price=models.IntegerField()
 
     def __int__(self):
         return self.id
